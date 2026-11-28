@@ -1,15 +1,13 @@
 package tuti.daos.presentacion;
 
-// PagoResponse representa el contrato de salida. Es lo que devolvemos al consultar
-
 import java.math.BigDecimal;
 import java.time.LocalDate;
 
-import jakarta.validation.constraints.*;
+import org.springframework.hateoas.RepresentationModel;
+
 import tuti.daos.enums.MediosPagos;
 
-
-public class PagoResponse {
+public class PagoResponse extends RepresentationModel<PagoResponse> {
     private Long id;
     private Long facturaId;
     private LocalDate fechaPago;
